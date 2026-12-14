@@ -13,7 +13,7 @@ The admin UI is at `http://localhost:4321/_emdash/admin`. `/admin` (and anything
 
 | File                     | Purpose                                                                            |
 | ------------------------ | ---------------------------------------------------------------------------------- |
-| `astro.config.mjs`       | Astro config with `emdash()` integration, database, and storage                    |
+| `astro.config.mjs`       | Astro config with `emdash()` integration and D1 database (no media storage yet)    |
 | `src/live.config.ts`     | EmDash loader registration (boilerplate -- don't modify)                           |
 | `seed/seed.json`         | Schema + initial contacts, applied only to a new, empty database                   |
 | `emdash-env.d.ts`        | Generated types for collections (auto-regenerated on dev server start)             |

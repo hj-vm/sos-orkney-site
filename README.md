@@ -9,7 +9,7 @@ A general-purpose starting point for building sites with [EmDash](https://github
 - Posts with category and tag archives
 - Static pages via slug routing
 - Seed data with demo content
-- D1 database and R2 storage pre-configured
+- D1 database pre-configured (no R2 media storage for now)
 
 ## Pages
 
@@ -27,7 +27,7 @@ A general-purpose starting point for building sites with [EmDash](https://github
 
 - **Runtime:** Cloudflare Workers
 - **Database:** D1
-- **Storage:** R2
+- **Storage:** none yet (media uploads disabled; add R2 to enable)
 - **Framework:** Astro with `@astrojs/cloudflare`
 
 ## Local Development
@@ -46,7 +46,7 @@ npx wrangler login
 npm run deploy
 ```
 
-The first deployment provisions the named D1 database and R2 bucket from `wrangler.jsonc`. See [Deploy to Cloudflare](https://docs.emdashcms.com/deployment/cloudflare/) for production setup, or use the deploy button above.
+The first deployment provisions the named D1 database from `wrangler.jsonc`. See [Deploy to Cloudflare](https://docs.emdashcms.com/deployment/cloudflare/) for production setup, or use the deploy button above.
 
 ## See Also
 

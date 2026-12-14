@@ -3,7 +3,6 @@
 // Runtime types generated with workerd@1.20260205.0 2026-02-24 nodejs_compat
 declare namespace Cloudflare {
 	interface Env {
-		MEDIA: R2Bucket;
 		DB: D1Database;
 	}
 }
