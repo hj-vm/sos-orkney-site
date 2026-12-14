@@ -1,0 +1,987 @@
+{
+	"$schema": "https://emdashcms.com/seed.schema.json",
+	"version": "1",
+	"meta": {
+		"name": "Starter",
+		"description": "A minimal EmDash starter with posts and pages",
+		"author": "EmDash"
+	},
+	"settings": {
+		"title": "My Site",
+		"tagline": "Built with EmDash"
+	},
+	"collections": [
+		{
+			"slug": "contacts",
+			"label": "Contacts",
+			"labelSingular": "Contact",
+			"description": "Support services directory fetched by the SOS app. Not shown on the website.",
+			"supports": [
+				"drafts",
+				"revisions",
+				"search"
+			],
+			"fields": [
+				{
+					"slug": "title",
+					"label": "Name",
+					"type": "string",
+					"required": true,
+					"searchable": true
+				},
+				{
+					"slug": "description",
+					"label": "Description",
+					"type": "text",
+					"searchable": true
+				},
+				{
+					"slug": "phone",
+					"label": "Phone",
+					"type": "string"
+				},
+				{
+					"slug": "text_number",
+					"label": "Text",
+					"type": "string"
+				},
+				{
+					"slug": "text_message",
+					"label": "Text message",
+					"type": "string"
+				},
+				{
+					"slug": "email",
+					"label": "Email",
+					"type": "string"
+				},
+				{
+					"slug": "website",
+					"label": "Website",
+					"type": "url"
+				},
+				{
+					"slug": "opening_hours",
+					"label": "Opening hours",
+					"type": "string"
+				},
+				{
+					"slug": "out_of_hours",
+					"label": "Out-of-hours number",
+					"type": "string"
+				},
+				{
+					"slug": "address",
+					"label": "Address",
+					"type": "text"
+				},
+				{
+					"slug": "friends_and_family",
+					"label": "For friends and family",
+					"type": "boolean"
+				}
+			]
+		}
+	],
+	"taxonomies": [
+		{
+			"name": "location",
+			"label": "Locations",
+			"labelSingular": "Location",
+			"hierarchical": false,
+			"collections": [
+				"contacts"
+			],
+			"terms": [
+				{
+					"slug": "orkney",
+					"label": "Orkney"
+				},
+				{
+					"slug": "national",
+					"label": "National"
+				}
+			]
+		},
+		{
+			"name": "age_group",
+			"label": "Age groups",
+			"labelSingular": "Age group",
+			"hierarchical": false,
+			"collections": [
+				"contacts"
+			],
+			"terms": [
+				{
+					"slug": "young",
+					"label": "Young"
+				},
+				{
+					"slug": "adult",
+					"label": "Adult"
+				},
+				{
+					"slug": "older-adult",
+					"label": "Older adult"
+				}
+			]
+		}
+	],
+	"content": {
+		"contacts": [
+			{
+				"id": "contact-advocacy-orkney",
+				"slug": "advocacy-orkney",
+				"status": "published",
+				"data": {
+					"title": "Advocacy Orkney",
+					"description": "Free, confidential help to speak up about things you may be avoiding or finding stressful, such as your health, money, work or housing. Advocates are not counsellors, but can help you understand your options.",
+					"phone": "01856 870111",
+					"website": "https://www.orkneycommunities.co.uk/ADVOCACYORKNEY/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-age-scotland-orkney",
+				"slug": "age-scotland-orkney",
+				"status": "published",
+				"data": {
+					"title": "Age Scotland Orkney",
+					"description": "Help and support for older people living in their own homes, so they can keep their independence and enjoy a good quality of life.",
+					"phone": "01856 872438",
+					"email": "enquiries@agescotlandorkney.org.uk",
+					"website": "https://www.ageuk.org.uk/scotland/orkney/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-children-and-adolescent-mental-health-services-camhs",
+				"slug": "children-and-adolescent-mental-health-services-camhs",
+				"status": "published",
+				"data": {
+					"title": "Children and Adolescent Mental Health Services (CAMHS)",
+					"description": "NHS Orkney's community mental health service for children and young people up to 18 with severe and long-lasting mental health conditions.",
+					"phone": "01856 888950",
+					"website": "https://www.ohb.scot.nhs.uk/children-and-adolescent-mental-health-services-camhs/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-community-mental-health-team",
+				"slug": "community-mental-health-team",
+				"status": "published",
+				"data": {
+					"title": "Community Mental Health Team",
+					"description": "An NHS Orkney team based at The Balfour, supporting people across Orkney with complex or long-lasting mental health needs.",
+					"phone": "01856 888280",
+					"website": "https://www.ohb.scot.nhs.uk/service/community-mental-health-services",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-crossroads-care-orkney",
+				"slug": "crossroads-care-orkney",
+				"status": "published",
+				"data": {
+					"title": "Crossroads Care Orkney",
+					"description": "Free short breaks for carers. A care attendant can look after the person you care for at home or take them out, so you can have some time for yourself.",
+					"phone": "01856 870500",
+					"email": "carers@crossroadsorkney.co.uk",
+					"website": "https://www.crossroadsorkney.co.uk/",
+					"opening_hours": "Monday to Friday, 9am to 5pm",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-fishermens-mission",
+				"slug": "fishermens-mission",
+				"status": "published",
+				"data": {
+					"title": "Fishermen's Mission",
+					"description": "Practical, financial and emotional support for fishermen and their families, on the water or at home.",
+					"phone": "07749 034647",
+					"website": "https://www.fishermensmission.org.uk/",
+					"opening_hours": "24/7 emergency service for accidents or illness at sea",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-gp-practices",
+				"slug": "gp-practices",
+				"status": "published",
+				"data": {
+					"title": "GP practices",
+					"description": "Your GP or nurse practitioner can talk with you about your mental health and help you get the right support. Contact details for every practice in Orkney are on the NHS Orkney website.",
+					"website": "https://www.ohb.scot.nhs.uk/our-services/gp-practices/",
+					"out_of_hours": "111 (NHS 24)",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-home-start-orkney",
+				"slug": "home-start-orkney",
+				"status": "published",
+				"data": {
+					"title": "Home-Start Orkney",
+					"description": "Trained volunteers supporting families with young children through challenging times.",
+					"phone": "01856 870770",
+					"email": "admin@homestartorkney.org.uk",
+					"website": "https://homestartorkney.org.uk/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-kirkwall-grammar-school-guidance",
+				"slug": "kirkwall-grammar-school-guidance",
+				"status": "published",
+				"data": {
+					"title": "Kirkwall Grammar School guidance",
+					"description": "Guidance teachers are always ready to listen and can help you find the support you need. If you can't find a guidance teacher, go to the school office.",
+					"phone": "01856 872102",
+					"email": "admin.kgs@glow.orkneyschools.org.uk",
+					"website": "https://www.kgsorkney.com/orkney-support-service.html",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-orkney-blide-trust",
+				"slug": "orkney-blide-trust",
+				"status": "published",
+				"data": {
+					"title": "Orkney Blide Trust",
+					"description": "A charity supporting people who have, or have had, experience of mental ill health, with a range of activities and ways to get involved.",
+					"phone": "01856 874874",
+					"website": "https://blidetrust.org.uk",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult"
+					]
+				}
+			},
+			{
+				"id": "contact-orkney-college-uhi-student-support",
+				"slug": "orkney-college-uhi-student-support",
+				"status": "published",
+				"data": {
+					"title": "Orkney College UHI student support",
+					"description": "Support for UHI Orkney students, including study skills, counselling and disability support.",
+					"phone": "01856 569000",
+					"website": "https://www.orkney.uhi.ac.uk/students/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult"
+					]
+				}
+			},
+			{
+				"id": "contact-orkney-rape-and-sexual-assault-service-orsas",
+				"slug": "orkney-rape-and-sexual-assault-service-orsas",
+				"status": "published",
+				"data": {
+					"title": "Orkney Rape and Sexual Assault Service (ORSAS)",
+					"description": "Emotional support for anyone aged 13 or over, of any gender, who has experienced rape or sexual violence at any time in their life. Also supports family, friends and partners.",
+					"phone": "01856 872298",
+					"email": "contact@orsas.scot",
+					"website": "https://www.orsas.scot/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-orkney-samaritans",
+				"slug": "orkney-samaritans",
+				"status": "published",
+				"data": {
+					"title": "Orkney Samaritans",
+					"description": "Your local Samaritans branch. Local call charges may apply.",
+					"phone": "0330 094 5717",
+					"website": "https://www.samaritans.org/branches/orkney/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-orkney-youth-cafe",
+				"slug": "orkney-youth-cafe",
+				"status": "published",
+				"data": {
+					"title": "Orkney Youth Cafe",
+					"description": "A drop-in for young people from S1 to age 19 to meet friends, take part in activities and find out about other services in Orkney.",
+					"phone": "01856 876084",
+					"website": "https://www.orkneyyouthcafe.co.uk/",
+					"opening_hours": "Wednesday to Saturday",
+					"address": "Kirkwall and St Ola Community Centre, Broad Street, Kirkwall, KW15 1DH",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-relationships-scotland-orkney",
+				"slug": "relationships-scotland-orkney",
+				"status": "published",
+				"data": {
+					"title": "Relationships Scotland Orkney",
+					"description": "Free, confidential counselling and support for adults, couples, young people and children, including help with drug and alcohol use, bereavement, relationship breakdown and family mediation.",
+					"phone": "01856 877750",
+					"website": "https://rsorkney.org.uk",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-right-there-counselling",
+				"slug": "right-there-counselling",
+				"status": "published",
+				"data": {
+					"title": "Right There Counselling",
+					"description": "Confidential counselling for young people up to 25, in person, online or by phone, for things like anxiety, depression, relationships, bullying or substance use.",
+					"phone": "07770 019147",
+					"email": "counsellingorkney@rightthere.org",
+					"website": "https://rightthere.org/",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-right-there-routes",
+				"slug": "right-there-routes",
+				"status": "published",
+				"data": {
+					"title": "Right There Routes",
+					"description": "Youth work for young people aged 12 to 26 affected by alcohol or drug use in their family, with one-to-one and group support and activities.",
+					"email": "wellbeingorkney@rightthere.org",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-right-there-young-persons-supported-accommodation",
+				"slug": "right-there-young-persons-supported-accommodation",
+				"status": "published",
+				"data": {
+					"title": "Right There Young Persons Supported Accommodation",
+					"description": "Supported accommodation for young people up to 25 who are homeless or at risk of homelessness, with help to build independent living skills. Referrals are through Orkney Islands Council Housing on 01856 873535.",
+					"email": "wellbeingorkney@rightthere.org",
+					"website": "https://rightthere.org/",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-salvation-army-kirkwall",
+				"slug": "salvation-army-kirkwall",
+				"status": "published",
+				"data": {
+					"title": "Salvation Army Kirkwall",
+					"description": "Here for you, in your community.",
+					"phone": "01856 877250",
+					"website": "https://www.salvationarmy.org.uk",
+					"address": "Junction Road, Kirkwall, KW15 1AX",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-stromness-academy-counselling",
+				"slug": "stromness-academy-counselling",
+				"status": "published",
+				"data": {
+					"title": "Stromness Academy counselling",
+					"description": "Private, confidential counselling in school for things like stress, anxiety, low mood, bullying, self-harm or family difficulties. Sessions can also take place online.",
+					"phone": "01856 850660",
+					"email": "admin.sa@glow.orkneyschools.org.uk",
+					"website": "https://www.stromnessacademy.org.uk/pupils-2/pupil-support/in-school-counselling-service/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-vital-talk",
+				"slug": "vital-talk",
+				"status": "published",
+				"data": {
+					"title": "Vital Talk",
+					"description": "Confidential counselling with professionally trained counsellors. A safe place to talk about whatever is weighing you down.",
+					"phone": "07510 927444",
+					"website": "http://www.orkneycommunities.co.uk/VITALTALK/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-womens-aid-orkney",
+				"slug": "womens-aid-orkney",
+				"status": "published",
+				"data": {
+					"title": "Women's Aid Orkney",
+					"description": "If you feel afraid, alone or that there is no way forward, Women's Aid Orkney will listen without judgement. In an emergency, call 999.",
+					"phone": "01856 877900",
+					"email": "info@womensaidorkney.org.uk",
+					"opening_hours": "Office hours 9am to 4.30pm",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-young-peoples-befriending-project",
+				"slug": "young-peoples-befriending-project",
+				"status": "published",
+				"data": {
+					"title": "Young People's Befriending Project",
+					"description": "Matches young people aged 8 to 18 with a volunteer befriender. They meet every two weeks to do activities they choose together.",
+					"website": "https://www.vaorkney.org.uk/befriending/young-peoples-befriending-project/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"orkney"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-anxiety-uk",
+				"slug": "anxiety-uk",
+				"status": "published",
+				"data": {
+					"title": "Anxiety UK",
+					"description": "Support, therapy and support groups to help you manage anxiety.",
+					"phone": "03444 775 774",
+					"website": "https://www.anxietyuk.org.uk/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-breathing-space",
+				"slug": "breathing-space",
+				"status": "published",
+				"data": {
+					"title": "Breathing Space",
+					"description": "A free, confidential phone line for anyone in Scotland who is feeling low, anxious or stressed.",
+					"phone": "0800 83 85 87",
+					"website": "https://breathingspace.scot/",
+					"opening_hours": "Monday to Thursday, 6pm to 2am. Friday 6pm to Monday 6am",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-calm-campaign-against-living-miserably",
+				"slug": "calm-campaign-against-living-miserably",
+				"status": "published",
+				"data": {
+					"title": "CALM (Campaign Against Living Miserably)",
+					"description": "A helpline and webchat for anyone aged 15 or over who is struggling or needs to talk.",
+					"phone": "0800 58 58 58",
+					"website": "https://www.thecalmzone.net/",
+					"opening_hours": "5pm to midnight, every day",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-childline",
+				"slug": "childline",
+				"status": "published",
+				"data": {
+					"title": "Childline",
+					"description": "Support for children and young people under 19.",
+					"phone": "0800 1111",
+					"website": "https://www.childline.org.uk/",
+					"opening_hours": "24/7",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-cruse-scotland",
+				"slug": "cruse-scotland",
+				"status": "published",
+				"data": {
+					"title": "Cruse Scotland",
+					"description": "Bereavement support for adults and children across Scotland, including a free helpline, online GriefChat for over 18s and one-to-one counselling.",
+					"phone": "0808 802 6161",
+					"email": "info@crusescotland.org.uk",
+					"website": "https://www.crusescotland.org.uk/",
+					"opening_hours": "Monday to Friday, 9am to 8pm. Weekends, 10am to 2pm",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-gambleaware",
+				"slug": "gambleaware",
+				"status": "published",
+				"data": {
+					"title": "GambleAware",
+					"description": "Free help if you're worried about how gambling makes you or someone else feel.",
+					"phone": "0808 8020 133",
+					"website": "https://www.begambleaware.org/",
+					"opening_hours": "24/7",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-mind",
+				"slug": "mind",
+				"status": "published",
+				"data": {
+					"title": "Mind",
+					"description": "Information and advice about mental health problems and where to get help.",
+					"phone": "0300 123 3393",
+					"email": "info@mind.org.uk",
+					"website": "https://www.mind.org.uk",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-missing-people",
+				"slug": "missing-people",
+				"status": "published",
+				"data": {
+					"title": "Missing People",
+					"description": "Free, confidential support for anyone thinking about going missing, who is missing, or who has been affected by someone going missing.",
+					"phone": "116 000",
+					"text_number": "116 000",
+					"email": "116000@missingpeople.org.uk",
+					"website": "https://www.missingpeople.org.uk/",
+					"opening_hours": "9am to 11pm",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-narcotics-anonymous",
+				"slug": "narcotics-anonymous",
+				"status": "published",
+				"data": {
+					"title": "Narcotics Anonymous",
+					"description": "Support from people in recovery for anyone who has a problem with drugs.",
+					"phone": "0300 999 1212",
+					"email": "pi@ukna.org",
+					"website": "https://ukna.org/",
+					"opening_hours": "10am to midnight",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-nhs-24",
+				"slug": "nhs-24",
+				"status": "published",
+				"data": {
+					"title": "NHS 24",
+					"description": "Urgent help with your mental or physical health when your GP practice is closed.",
+					"phone": "111",
+					"website": "https://www.nhs24.scot/",
+					"opening_hours": "24/7",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-no-panic",
+				"slug": "no-panic",
+				"status": "published",
+				"data": {
+					"title": "No Panic",
+					"description": "Self-help recovery support to help you manage anxiety and panic and work towards recovery.",
+					"phone": "0300 772 9844",
+					"website": "https://nopanic.org.uk/",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-papyrus-hopeline247",
+				"slug": "papyrus-hopeline247",
+				"status": "published",
+				"data": {
+					"title": "Papyrus HOPELINE247",
+					"description": "Suicide prevention support for young people, and anyone worried about a young person.",
+					"phone": "0800 068 4141",
+					"website": "https://www.papyrus-uk.org/",
+					"opening_hours": "24/7",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young"
+					]
+				}
+			},
+			{
+				"id": "contact-samaritans",
+				"slug": "samaritans",
+				"status": "published",
+				"data": {
+					"title": "Samaritans",
+					"description": "Someone to listen, with no judgement and no pressure, whatever you're going through.",
+					"phone": "116 123",
+					"website": "https://www.samaritans.org/",
+					"opening_hours": "24/7",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-shout",
+				"slug": "shout",
+				"status": "published",
+				"data": {
+					"title": "Shout",
+					"description": "Free, confidential text support for anyone who is struggling to cope. Text SHOUT to 85258.",
+					"text_number": "85258",
+					"text_message": "SHOUT",
+					"website": "https://giveusashout.org/",
+					"opening_hours": "24/7",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-the-silver-line",
+				"slug": "the-silver-line",
+				"status": "published",
+				"data": {
+					"title": "The Silver Line",
+					"description": "Friendship and support for older people, any time.",
+					"phone": "0800 4 70 80 90",
+					"website": "https://www.thesilverline.org.uk/",
+					"opening_hours": "24/7",
+					"friends_and_family": false
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"older-adult"
+					]
+				}
+			},
+			{
+				"id": "contact-togetherall",
+				"slug": "togetherall",
+				"status": "published",
+				"data": {
+					"title": "Togetherall",
+					"description": "A free, anonymous online community where you can talk about what's on your mind, with trained professionals on hand. Free for people in Orkney.",
+					"website": "https://togetherall.com/en-gb/",
+					"opening_hours": "24/7",
+					"friends_and_family": true
+				},
+				"taxonomies": {
+					"location": [
+						"national"
+					],
+					"age_group": [
+						"young",
+						"adult",
+						"older-adult"
+					]
+				}
+			}
+		]
+	}
+}

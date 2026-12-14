@@ -1,0 +1,14 @@
+---
+import { getSiteSettings } from "emdash";
+import Base from "../layouts/Base.astro";
+import { resolveStarterSiteIdentity } from "../utils/site-identity";
+
+const { siteTitle, siteTagline } = resolveStarterSiteIdentity(
+	await getSiteSettings(),
+);
+---
+
+<Base title={siteTitle} description={siteTagline}>
+	<h1>{siteTitle}</h1>
+	{siteTagline && <p>{siteTagline}</p>}
+</Base>
