@@ -22,6 +22,10 @@ export default defineConfig({
   routeRules: {
     "/": { maxAge: 3600, swr: 60, tags: ["all"] },
     "/api/contacts.json": { maxAge: 3600, swr: 60, tags: ["contacts", "all"] },
+    "/api/learning.json": { maxAge: 3600, swr: 60, tags: ["learning", "all"] },
+    "/api/videos.json": { maxAge: 3600, swr: 60, tags: ["videos", "all"] },
+    "/learning": { maxAge: 3600, swr: 60, tags: ["learning", "all"] },
+    "/learning/[slug]": { maxAge: 3600, swr: 60, tags: ["learning", "all"] },
   },
 
   image: {
@@ -36,6 +40,29 @@ export default defineConfig({
           // No media storage for now (no R2 bucket), so media uploads are
           // disabled. To enable: add r2({ binding: "MEDIA" }) here and an
           // r2_buckets entry in wrangler.jsonc.
+          // Unused areas, hidden from the admin menu. This only removes links.
+          admin: {
+              hiddenNavItems: [
+                  "media",
+                  "bylines",
+                  "comments",
+                  "menus",
+                  "redirects",
+                  "widgets",
+                  "sections",
+                  "calendar",
+                  "import",
+              ],
+          },
+          plugins: [
+              {
+                  id: "content-checks",
+                  version: "1.0.0",
+                  format: "native",
+                  entrypoint: "/src/plugins/content-checks.ts",
+                  capabilities: ["content:write"],
+              },
+          ],
       }),
 	],
 

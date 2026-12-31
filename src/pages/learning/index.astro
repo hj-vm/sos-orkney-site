@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import { getLearningTopics } from "../../utils/learning";
+
+const { topics, cacheHint, error } = await getLearningTopics("Website");
+if (error) throw error;
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+---
+
+<Base title="Learning">
+	<div class="mx-auto max-w-prose px-4 py-8">
+		<h1 class="text-3xl font-bold">Learning</h1>
+		<ul class="mt-6 space-y-4">
+			{
+				topics.map(({ id, data }) => (
+					<li>
+						<a href={`/learning/${id}`} class="text-lg font-semibold underline">
+							{data.title}
+						</a>
+						{data.card_summary && <p class="mt-1">{data.card_summary}</p>}
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</Base>

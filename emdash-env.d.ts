@@ -3,7 +3,7 @@
 
 /// <reference types="emdash/locals" />
 
-import type { BylineSummary, ContentBylineCredit, TaxonomyTerm } from "emdash";
+import type { BylineSummary, ContentBylineCredit, TaxonomyTerm, PortableTextBlock } from "emdash";
 
 export interface Contact {
   id: string;
@@ -28,8 +28,44 @@ export interface Contact {
   terms?: Record<string, TaxonomyTerm[]>;
 }
 
+export interface Learning {
+  id: string;
+  slug: string | null;
+  status: string;
+  title: string;
+  card_summary?: string;
+  content?: PortableTextBlock[];
+  show_on: ("App" | "Website")[];
+  sort_order?: number;
+  createdAt: Date;
+  updatedAt: Date;
+  publishedAt: Date | null;
+  byline?: BylineSummary | null;
+  bylines?: ContentBylineCredit[];
+  terms?: Record<string, TaxonomyTerm[]>;
+}
+
+export interface Video {
+  id: string;
+  slug: string | null;
+  status: string;
+  title: string;
+  video_url: string;
+  source?: string;
+  show_on: ("App" | "Website")[];
+  sort_order?: number;
+  createdAt: Date;
+  updatedAt: Date;
+  publishedAt: Date | null;
+  byline?: BylineSummary | null;
+  bylines?: ContentBylineCredit[];
+  terms?: Record<string, TaxonomyTerm[]>;
+}
+
 declare module "emdash" {
   interface EmDashCollections {
     contacts: Contact;
+    learning: Learning;
+    videos: Video;
   }
 }

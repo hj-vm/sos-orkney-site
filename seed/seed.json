@@ -81,6 +81,117 @@
 					"type": "boolean"
 				}
 			]
+		},
+		{
+			"slug": "learning",
+			"label": "Learning",
+			"labelSingular": "Topic",
+			"description": "Topics for the Learning section. \"Show on\" decides whether each one appears in the app, on the website, or both.",
+			"urlPattern": "/learning/{slug}",
+			"supports": [
+				"drafts",
+				"revisions"
+			],
+			"admin": {
+				"listColumns": [
+					"sort_order",
+					"show_on"
+				]
+			},
+			"fields": [
+				{
+					"slug": "title",
+					"label": "Title",
+					"type": "string",
+					"required": true
+				},
+				{
+					"slug": "card_summary",
+					"label": "Card summary",
+					"type": "text"
+				},
+				{
+					"slug": "content",
+					"label": "Content",
+					"type": "portableText"
+				},
+				{
+					"slug": "show_on",
+					"label": "Show on",
+					"type": "multiSelect",
+					"required": true,
+					"validation": {
+						"options": [
+							"App",
+							"Website"
+						]
+					}
+				},
+				{
+					"slug": "sort_order",
+					"label": "Order",
+					"type": "integer",
+					"validation": {
+						"min": 1
+					}
+				}
+			]
+		},
+		{
+			"slug": "videos",
+			"label": "Videos",
+			"labelSingular": "Video",
+			"description": "YouTube and Vimeo videos. \"Show on\" decides whether each one is for the app, the website, or both.",
+			"supports": [
+				"drafts",
+				"revisions"
+			],
+			"admin": {
+				"listColumns": [
+					"sort_order",
+					"source",
+					"show_on"
+				]
+			},
+			"fields": [
+				{
+					"slug": "title",
+					"label": "Title",
+					"type": "string",
+					"required": true
+				},
+				{
+					"slug": "video_url",
+					"label": "Video link",
+					"type": "url",
+					"required": true
+				},
+				{
+					"slug": "source",
+					"label": "Source",
+					"type": "string"
+				},
+				{
+					"slug": "show_on",
+					"label": "Show on",
+					"type": "multiSelect",
+					"required": true,
+					"validation": {
+						"options": [
+							"App",
+							"Website"
+						]
+					}
+				},
+				{
+					"slug": "sort_order",
+					"label": "Order",
+					"type": "integer",
+					"validation": {
+						"min": 1
+					}
+				}
+			]
 		}
 	],
 	"taxonomies": [
@@ -980,6 +1091,1506 @@
 						"adult",
 						"older-adult"
 					]
+				}
+			}
+		],
+		"learning": [
+			{
+				"id": "learning-app-overview",
+				"slug": "app-overview",
+				"status": "published",
+				"data": {
+					"title": "App overview",
+					"card_summary": "You are not alone, and things can get better.",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k0",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1",
+									"text": "If you are having thoughts of suicide, you are not alone. Many people have had suicidal thoughts at some point in their lives. Some problems and experiences can leave you feeling hopeless and overwhelmed. Feeling suicidal is not a sign of weakness. It can often make you feel you have no other option, but this is not true. We know that with time and support, things can and do get better. The pain, as well as the suicidal feelings, will pass.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3",
+									"text": "Take hope in the fact that people ",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k4",
+									"text": "DO",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k5",
+									"text": " get through this, even if they are feeling as badly as you do now. You can and will get through your difficult time.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k6",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k7",
+									"text": "SOS Orkney is designed to support you and help to cope with your suicidal urges when they arise so that you may continue your path to recovery.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k8",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k9",
+									"text": "Please take time to read the Learn section and fill out your safety plan. In this plan you can identify your triggers, add your coping strategies, log fond memories and contact details for those who can help you. The safety plan will come in handy when you are experiencing a difficult time. Once it is completed, you can follow the steps in your safety plan to ensure your safety. If you feel following your safety plan is not enough, call for help or emergency services using the “I need help now” button.",
+									"marks": []
+								}
+							]
+						}
+					],
+					"show_on": [
+						"App"
+					],
+					"sort_order": 1
+				}
+			},
+			{
+				"id": "learning-helping-to-cope",
+				"slug": "helping-to-cope",
+				"status": "published",
+				"data": {
+					"title": "Helping to cope",
+					"card_summary": "Things you can do when it feels hard.",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k0",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1",
+									"text": "Promise not to do anything right now",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3",
+									"text": "Even if you are in a lot of pain, give yourself some distance between thoughts and action. Make a promise to yourself like “I won’t do anything drastic”. Thoughts and actions are two different things. Wait so you can put some distance between your thoughts and your actions.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k4",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k5",
+									"text": "Follow your safety plan",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k6",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k7",
+									"text": "Do activities that have helped you to cope in the past, reflect on the reasons to live, go to a safe place to distract yourself, or contact friends / family / professionals.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k8",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k9",
+									"text": "Stay active! Orkney has a wealth of activities and clubs you can take part in; we are so lucky to have a variety of places for long walks and a bit of time out when needed.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ka",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kb",
+									"text": "If this is not enough or not possible, press “I need help now” and reach out for help.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kc",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kd",
+									"text": "Avoid dangerous substances / objects",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ke",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kf",
+									"text": "Suicidal thoughts can become even stronger when you have taken alcohol or drugs. It is critical to remove yourself from places where you may have access to things you can use to hurt yourself or even areas of danger in Orkney such as cliff edges or deep bodies of water.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kg",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kh",
+									"text": "Reach out",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ki",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kj",
+									"text": "If you are worried that you may lose control or do something to hurt yourself, tell someone. Make sure you are around someone you trust.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kk",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kl",
+									"text": "If you are alone, press the ",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "km",
+									"text": "I need help now",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "kn",
+									"text": " button and seek help.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ko",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kp",
+									"text": "Do the opposite of how you feel",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kq",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kr",
+									"text": "When you have thoughts of suicide, it can be helpful to do the opposite of how you feel. For example, when you want to be alone, do the opposite, surround yourself with your friends and family or be in the company of someone you trust. Break the habit by doing the opposite of the things you know aren’t good for you.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ks",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kt",
+									"text": "Problem solve",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ku",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kv",
+									"text": "Think of ways that you can potentially solve your problems. Make a list of all the problems you are dealing with just now. Then, make a list of all the solutions you can think of to those problems. Dealing with one or two small problems can help to put an end to immediate feelings of suicide. Once you are thinking more clearly you can tackle bigger problems.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kw",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kx",
+									"text": "Top Tip: Asking someone you trust to help you with this can be useful.",
+									"marks": []
+								}
+							]
+						}
+					],
+					"show_on": [
+						"App"
+					],
+					"sort_order": 2
+				}
+			},
+			{
+				"id": "learning-making-your-environment-safe",
+				"slug": "making-your-environment-safe",
+				"status": "published",
+				"data": {
+					"title": "Making your environment safe",
+					"card_summary": "Small steps that can keep you safe.",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k0",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1",
+									"text": "It is critical to make your environment safe by removing things you could use to hurt yourself. Either remove them yourself or talk to a trusted friend or family member and have them remove objects such as knives, guns, ropes, razors, pills or even your car keys if you have thought of travelling to dangerous areas.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3",
+									"text": "If you need pills regularly, your trusted friend or family member can give you the pills on an as-needed basis according to the prescription. You may even wish to opt not to travel alone to dangerous areas of Orkney such as our coasts or lochs. If you have a specific plan in place, make sure to tell your trusted friend or family member about the plan so they can ensure your safety.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k4",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k5",
+									"text": "IMPORTANT:",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k6",
+									"text": " Remember to contact Police Scotland if you require a gun to be held in another property which is not recorded upon your licence.",
+									"marks": []
+								}
+							]
+						}
+					],
+					"show_on": [
+						"App"
+					],
+					"sort_order": 3
+				}
+			},
+			{
+				"id": "learning-your-recovery",
+				"slug": "your-recovery",
+				"status": "published",
+				"data": {
+					"title": "Your recovery",
+					"card_summary": "Looking after yourself.",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k0",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1",
+									"text": "Reaching out for help",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3",
+									"text": "Get professional support by talking to your doctor or actively seeking professional support either in person or online. Mental health professionals, friends and family are a fantastic source of help and support. Orkney benefits from many support groups, social & sports clubs in the area that can help you share your experiences and listen to the experiences of others in an understanding manner. You can learn more about these services under “Professional contacts”, where we list local and national supports.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k4",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k5",
+									"text": "Make a schedule",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k6",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k7",
+									"text": "Follow a routine for yourself every day and stick to it as closely as possible. For example, wake up at a regular time, sleep at a regular time, and have regular planned activities in your day such as exercising or showering.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k8",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k9",
+									"text": "Take care of yourself",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ka",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kb",
+									"text": "It’s important to take good care of yourself.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kc",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kd",
+									"text": "Strategies that have been shown to improve your mood are exercising, getting proper nutrition, sleeping well, scheduling relaxing experiences such as showers or baths, getting more sunlight, and forming supportive relationships.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ke",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kf",
+									"text": "Identify signs of suicidal thoughts",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kg",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kh",
+									"text": "In your safety plan you can identify warning signs of a suicidal crisis, such as certain situations, places, or people. Try to find ways to avoid these triggers and add these to your coping strategies.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "ki",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kj",
+									"text": "Things to avoid",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "kk",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kl",
+									"text": "Being alone",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "km",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kn",
+									"text": "Alcohol and drugs",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ko",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kp",
+									"text": "Doing things that make you feel worse",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "kq",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kr",
+									"text": "Dwelling on thoughts of suicide",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						}
+					],
+					"show_on": [
+						"App"
+					],
+					"sort_order": 4
+				}
+			},
+			{
+				"id": "learning-suicide-prevention",
+				"slug": "suicide-prevention",
+				"status": "published",
+				"data": {
+					"title": "Suicide prevention",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k0",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1",
+									"text": "Please take any signs of suicidal thought seriously. On this page we cover the warning signs of suicide, how to talk to a suicidal person about suicide, responding to a suicidal crisis, and supporting them during recovery.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k3",
+									"text": "Warning signs",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k4",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k5",
+									"text": "Some of the warning signs you should be aware of are:",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k6",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k7",
+									"text": "Talking about wanting to die or to kill oneself.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k8",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k9",
+									"text": "Looking for a way to kill oneself, such as searching online or buying a gun.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ka",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kb",
+									"text": "Talking about feeling hopeless or having no reason to live.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "kc",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kd",
+									"text": "Talking about feeling trapped or in unbearable pain.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ke",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kf",
+									"text": "Talking about being a burden to others.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "kg",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kh",
+									"text": "Increasing the use of alcohol or drugs.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ki",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kj",
+									"text": "Acting anxious or agitated; behaving recklessly.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "kk",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kl",
+									"text": "Sleeping too little or too much.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "km",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kn",
+									"text": "Withdrawn or feeling isolated.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ko",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kp",
+									"text": "Showing rage or talking about seeking revenge.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "kq",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kr",
+									"text": "Displaying extreme mood swings.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ks",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kt",
+									"text": "Preoccupation with death.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ku",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kv",
+									"text": "Suddenly happier, calmer.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "kw",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kx",
+									"text": "Loss of interest in things one cares about.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "ky",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "kz",
+									"text": "Visiting or calling people to say goodbye.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k10",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k11",
+									"text": "Making arrangements; setting one’s affairs in order.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k12",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k13",
+									"text": "Giving things away, such as prized possessions.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k14",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k15",
+									"text": "Unusually emotive messages via text, email or other means.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k16",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k17",
+									"text": "Behaviour out of the ordinary.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k18",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k19",
+									"text": "Talking to a suicidal person",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k1a",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1b",
+									"text": "If you think a friend or family member is considering suicide, you might be afraid to bring up the subject. However, talking openly about suicidal thoughts and feelings can save a life. The easiest way to start the conversation is simply to ask: Are you having thoughts of suicide?",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k1c",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1d",
+									"text": "Be direct. Talk openly and matter-of-factly about suicide.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1e",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1f",
+									"text": "Be willing to listen. Allow expressions of feelings. Accept the feelings.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1g",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1h",
+									"text": "Be non-judgmental. Don’t debate whether suicide is right or wrong, or whether feelings are good or bad. Don’t lecture on the value of life.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1i",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1j",
+									"text": "Get involved. Become available. Show interest and support.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1k",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1l",
+									"text": "Don’t dare them to do it.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1m",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1n",
+									"text": "Don’t act shocked. This will put distance between you.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1o",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1p",
+									"text": "Don’t be sworn to secrecy. Seek support.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1q",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1r",
+									"text": "Offer hope that alternatives are available but do not offer glib reassurance.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1s",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1t",
+									"text": "Take action. Remove anything that the person could potentially harm themselves with.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1u",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1v",
+									"text": "This could include car keys where they mentioned taking a trip to areas of danger such as our island’s coasts where large cliff faces and bodies of water exist.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 2
+						},
+						{
+							"_type": "block",
+							"_key": "k1w",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1x",
+									"text": "Get help from people or agencies specialising in crisis intervention and suicide prevention.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1y",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1z",
+									"text": "Respond quickly in crisis",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k20",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k21",
+									"text": "When somebody tells you they are thinking about suicide, you can start with evaluating the level of suicide risk that the person is in.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k22",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k23",
+									"text": "Level of suicide risk",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k24",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k25",
+									"text": "Low - thoughts of suicide, but no plan or intent",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k26",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27",
+									"text": "Medium - thoughts of suicide with vague plan, but no suicidal actions",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k28",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k29",
+									"text": "High - thoughts of suicide with specific plan",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k2a",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2b",
+									"text": "Very high - thoughts of suicide with specific plan and intent to carry out the plan",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k2c",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2d",
+									"text": "If a suicide attempt seems imminent, call a local crisis centre, dial 999, or take the person to A&E. Remove any potentially lethal objects or means from the vicinity but do not, under any circumstances, leave a suicidal person alone.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2e",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2f",
+									"text": "Support during recovery",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2g",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2h",
+									"text": "Remove potential means of suicide - Remove knives, ropes and other potential lethal objects or means such as car keys from the suicidal person. If they are likely to overdose on pills, then keep medications with you and give them out only as necessary to follow the prescription. You may opt not to travel alone to places of danger such as cliff faces or areas of large bodies of water.",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k2i",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2j",
+									"text": "Get them professional help - Encourage the person to seek a mental health professional, be it a doctor or therapist. You can call a crisis line for help and guidance, even if you yourself are not suicidal.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k2k",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2l",
+									"text": "Support them - Ask the person every so often how they are feeling so that if the person is going through another suicidal crisis, you can ensure they are not alone. Encourage the person to reach out to you if they are feeling acutely suicidal.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k2m",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2n",
+									"text": "Take care of yourself - It can be emotionally difficult to support a person for an extended period of time. It is important for you to make sure your own health and happiness are solid.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k2o",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2p",
+									"text": "Have a backup plan - if the main person who provides support is unavailable, is there an alternative? Having an alternative person helps to ensure that in a crisis there is more than one contact to provide help and support.",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k2q",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k2r",
+									"text": "While you cannot simply control the suicidal person and make them better, you can control how well you take care of yourself. Those who support people who live with suicidal thoughts also need help and support. The SOS app lists services that also support friends and family. Remember, these services are here to help everyone.",
+									"marks": []
+								}
+							]
+						}
+					],
+					"show_on": [
+						"Website"
+					],
+					"sort_order": 5
+				}
+			}
+		],
+		"videos": [
+			{
+				"id": "video-what-is-mental-health",
+				"slug": "what-is-mental-health",
+				"status": "published",
+				"data": {
+					"title": "What is Mental Health?",
+					"video_url": "https://vimeo.com/450051310",
+					"source": "NHS Education for Scotland",
+					"show_on": [
+						"App"
+					],
+					"sort_order": 1
+				}
+			},
+			{
+				"id": "video-how-to-talk-about-mental-health",
+				"slug": "how-to-talk-about-mental-health",
+				"status": "published",
+				"data": {
+					"title": "How to talk about Mental Health",
+					"video_url": "https://vimeo.com/450052951",
+					"source": "NHS Education for Scotland",
+					"show_on": [
+						"App"
+					],
+					"sort_order": 2
+				}
+			},
+			{
+				"id": "video-what-are-mental-health-problems",
+				"slug": "what-are-mental-health-problems",
+				"status": "published",
+				"data": {
+					"title": "What are mental health problems?",
+					"video_url": "https://www.youtube.com/watch?v=AUWhdmKyOE8",
+					"source": "Mind",
+					"show_on": [
+						"App"
+					],
+					"sort_order": 3
+				}
+			},
+			{
+				"id": "video-understanding-suicide-and-self-harm",
+				"slug": "understanding-suicide-and-self-harm",
+				"status": "published",
+				"data": {
+					"title": "Understanding Suicide and Self-Harm",
+					"video_url": "https://www.youtube.com/watch?v=Qq-xrQKx1Pg",
+					"source": "American Psychiatric Association",
+					"show_on": [
+						"App"
+					],
+					"sort_order": 4
+				}
+			},
+			{
+				"id": "video-what-everyone-should-know-about-suicide",
+				"slug": "what-everyone-should-know-about-suicide",
+				"status": "published",
+				"data": {
+					"title": "What everyone should know about suicide",
+					"video_url": "https://www.youtube.com/watch?v=dpWuf96-G7g",
+					"source": "Science Animated",
+					"show_on": [
+						"App"
+					],
+					"sort_order": 5
+				}
+			},
+			{
+				"id": "video-8-tips-for-dealing-with-suicidal-thoughts",
+				"slug": "8-tips-for-dealing-with-suicidal-thoughts",
+				"status": "published",
+				"data": {
+					"title": "8 Tips for Dealing with Suicidal Thoughts",
+					"video_url": "https://www.youtube.com/watch?v=n3ZkL5T5Y5M",
+					"source": "Psych2Go",
+					"show_on": [
+						"App"
+					],
+					"sort_order": 6
 				}
 			}
 		]
